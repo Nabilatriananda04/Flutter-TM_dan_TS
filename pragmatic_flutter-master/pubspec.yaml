@@ -1,0 +1,58 @@
+name: pragmatic_flutter
+description: Pragmatic Flutter Books App (Upgraded)
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Networking (Chapter 12)
+  http: ^1.2.1
+
+  # Open links (web / mobile)
+  url_launcher: ^6.2.5
+
+  # State management
+  provider: ^6.1.2
+
+  # BLoC
+  flutter_bloc: ^8.1.3
+
+  # Local storage (Web supported)
+  shared_preferences: ^2.2.2
+
+  # Database (ONLY used in later chapters, not web runtime)
+  drift: ^2.15.0
+  drift_flutter: ^0.2.0
+  sqlite3_flutter_libs: ^0.5.24
+  path_provider: ^2.1.2
+  path: ^1.9.0
+
+  # Icons
+  cupertino_icons: ^1.0.6
+  font_awesome_flutter: ^10.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  test: ^1.25.2
+  build_runner: ^2.4.8
+  drift_dev: ^2.15.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/book_cover.png
+    - assets/flutter_icon.png
+
+  fonts:
+    - family: Pangolin
+      fonts:
+        - asset: assets/fonts/Pangolin-Regular.ttf
